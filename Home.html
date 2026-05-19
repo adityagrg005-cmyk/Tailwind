@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Web Summit - Tailwind Project</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
 </head>
+
 <body class="bg-white text-slate-800">
     <nav class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
         <div class="max-w-5xl mx-auto px-6 py-4 flex item-center justify-between ">
@@ -24,7 +27,8 @@
 
     <section class="bg-gradient-to-br from-indigo-50 to-white">
         <div class="max-w-5xl mx-auto px-6 py-25 text-center">
-            <span class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-6 py-4 rounded-full uppercase tracking-widest mb-6">
+            <span
+                class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-6 py-4 rounded-full uppercase tracking-widest mb-6">
                 Annual Event. 2026
             </span>
             <h1 class="font-display text-5xl md:text-7xl font-extrabold text-slate-900 leading-tight mb-6">
@@ -32,26 +36,71 @@
                 <span class="text-indigo-600">Summit</span>
             </h1>
             <p class="text-lg md:text-xl text-slate-500 mx-w-xl x-auto mb-10">
-           A one day gathering for designer,developers and visionaries to explore the possibilities of modern web development
+                A one day gathering for designer,developers and visionaries to explore the possibilities of modern web
+                development
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="#" class="bg-indigo-600 text-white px-8 py-3.5 rounded-full text-semibold text-base hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200">
-                Get Your ticket
-              </a>
-              <a href="#" class="border-2 border-slate-200 text-slate-700 px-8 py-3.5 rounded-full font-semibold hover:border-slate-400 hover:bg-slate-50 transition-colors">Learn More</a>
+                <a href="#"
+                    class="bg-indigo-600 text-white px-8 py-3.5 rounded-full text-semibold text-base hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200">
+                    Get Your ticket
+                </a>
+                <a href="#"
+                    class="border-2 border-slate-200 text-slate-700 px-8 py-3.5 rounded-full font-semibold hover:border-slate-400 hover:bg-slate-50 transition-colors">Learn
+                    More</a>
             </div>
         </div>
     </section>
     <!-- End of hero section -->
     <section class="py-20 bg-white">
-      <div class="max-w-5xl mx-auto px-6">
-        <div class="text-center mb-12">
-          <p class="text-sm font-semibold text-indigo-500 uppercase tracking-widest mb-2">
-            Event Details
-          </p>
-          <h2 class="font-display text-3xl font-bold text-slate-900">Everything you need to know about the event </h2>
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <p class="text-sm font-extrabold text-indigo-500 uppercase tracking-widest mb-2 ">
+                    Event Details
+                </p>
+                <h2 class="font-display text-3xl font-sans text-slate-900">Everything you need to know about the event
+                </h2>
+
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div
+                    class="bg-slate-50 border-slate-100 rounded-2xl p-8 text-center hover:translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <div class="mb-4">
+                        <i class="fa-light fa-business-time"></i>
+                    </div>
+                    <p class="text-xs font-semibold text-slate-400 tracking-wide mb-2">
+                        use date and time icon
+                    </p>
+                    <h3 class="font-display">June 15 2026</h3>
+                    <p class="text-sm text-slate-500">9:00AM - 6:00PM</p>
+
+                </div>
+                <!-- end of card 1 -->
+                <div
+                    class="bg-slate-600 rounded-2xl p-8 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <div class="mb-4">Location icon</div>
+                    <p class="text-xs font-semibold text-indigo-200 tracking-wide uppercase mb-2">
+                        Venue
+                    </p>
+                    <h3 class="text-display text-xl fot bold text-white">
+                        Cedargate
+                    </h3>
+                    <p class="text-sm text-indigo-200">Jhamsikhel Lalitpur</p>
+                </div>
+                <!-- end of card 2 -->
+                <div
+                    class="bg-emerald-500 rounded-2xl p-10 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <div class="mb-4">
+                        <h2>List of Speakers</h2>
+                        <hr >
+                        <ul>
+                            <li class="text-blue-100">Nayan dostu</li>
+                            <li class="text-blue-100">Harsh dostu</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
     </section>
 </body>
+
 </html>
