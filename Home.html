@@ -1,25 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Web Summit - Tailwind Project</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 
 <body class="bg-white text-slate-800">
     <nav class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
-        <div class="max-w-5xl mx-auto px-6 py-4 flex item-center justify-between ">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex item-center justify-between">
             <span class="font-display text-xl font-bold text-indigo-600">Webcraft</span>
             <ul class="hidden md:flex gap-8">
-                <li><a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">About</a>
+                <li>
+                    <a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">About</a>
                     <a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">Schedule</a>
                     <a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">Speaker</a>
                 </li>
-
             </ul>
         </div>
     </nav>
@@ -36,8 +36,8 @@
                 <span class="text-indigo-600">Summit</span>
             </h1>
             <p class="text-lg md:text-xl text-slate-500 mx-w-xl x-auto mb-10">
-                A one day gathering for designer,developers and visionaries to explore the possibilities of modern web
-                development
+                A one day gathering for designer,developers and visionaries to explore
+                the possibilities of modern web development
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="#"
@@ -51,42 +51,57 @@
         </div>
     </section>
     <!-- End of hero section -->
+
     <section class="py-20 bg-white">
         <div class="max-w-5xl mx-auto px-6">
             <div class="text-center mb-12">
-                <p class="text-sm font-extrabold text-indigo-500 uppercase tracking-widest mb-2 ">
+                <p class="text-sm font-extrabold text-indigo-500 uppercase tracking-widest mb-2">
                     Event Details
                 </p>
-                <h2 class="font-display text-3xl font-sans text-slate-900">Everything you need to know about the event
+                <h2 class="font-display text-3xl font-sans text-slate-900">
+                    Everything you need to know about the event
                 </h2>
-
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div
                     class="bg-slate-50 border-slate-100 rounded-2xl p-8 text-center hover:translate-y-1 hover:shadow-lg transition-all duration-300">
                     <div class="mb-4">
-                        <i class="fa-light fa-business-time"></i>
+                        <i class="fa-solid fa-calendar"></i>
                     </div>
                     <p class="text-xs font-semibold text-slate-400 tracking-wide mb-2">
-                        use date and time icon
+                        Date and Time
                     </p>
                     <h3 class="font-display">June 15 2026</h3>
                     <p class="text-sm text-slate-500">9:00AM - 6:00PM</p>
-
                 </div>
                 <!-- end of card 1 -->
+
                 <div
                     class="bg-slate-600 rounded-2xl p-8 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <div class="mb-4">Location icon</div>
+                    <div class="mb-4 text-white">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                    </div>
                     <p class="text-xs font-semibold text-indigo-200 tracking-wide uppercase mb-2">
                         Venue
                     </p>
-                    <h3 class="text-display text-xl fot bold text-white">
-                        Cedargate
-                    </h3>
+                    <h3 class="text-display text-xl font-bold text-white">Cedargate</h3>
                     <p class="text-sm text-indigo-200">Jhamsikhel Lalitpur</p>
                 </div>
                 <!-- end of card 2 -->
+
+                <div 
+                    class="bg-emerald-900 rounded-2xl p-8 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <div class="mb-4 text-amber-50 text-4xl">
+                        <i class="fa-solid fa-microphone"></i>
+                    </div>
+                    <p class="texr-xs font-semibold text-indigo-200 tracking-wide uppercase mb-2"
+                    >
+                        Speaker
+                    </p>
+                    <h3 class="text-display text-xl font-bold text-white">Atul Sinjali</h3>
+                    <p class="text sm text-indigo-200">Full-Stack Developer</p>
+                </div>
+                <!-- end of card 3 -->
                 <div
                     class="bg-emerald-500 rounded-2xl p-10 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
                     <div class="mb-4">
@@ -98,6 +113,7 @@
                         </ul>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
