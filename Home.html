@@ -1,85 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Web Summit - Tailwind Project</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Web Summit - Tailwind Project</title>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  </head>
 </head>
-
 <body class="bg-white text-slate-800">
     <nav class="sticky top-0 z-50 bg-white border-b border-slate-100 shadow-sm">
-        <div class="max-w-5xl mx-auto px-6 py-4 flex item-center justify-between">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex item-center justify-between ">
             <span class="font-display text-xl font-bold text-indigo-600">Webcraft</span>
             <ul class="hidden md:flex gap-8">
                 <li>
-                    <a href="#" class="mx-4 text-sm font-medium text-slate-500 hover:text-indigo-600">About</a>
-                    <a href="#" class="mx-4 text-sm font-medium text-slate-500 hover:text-indigo-600">Schedule</a>
-                    <a href="#" class="mx-4 text-sm font-medium text-slate-500 hover:text-indigo-600">Speaker</a>
+                    <a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">About</a>
+                </li>
+                <li>
+                    <a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">Schedule</a>
+                </li>
+                <li>
+                    <a href="#" class="text-sm font-medium text-slate-500 hover:text-indigo-600">Speaker</a>
                 </li>
             </ul>
+            <a href="#" class="bg-indigo-600 text-white text-sm text-semibold px-5 py-2 rounded-full hover:bg-indigo-700 transition-colors">
+                Register Now
+            </a>
         </div>
     </nav>
     <!-- end of nav -->
 
     <section class="bg-gradient-to-br from-indigo-50 to-white">
         <div class="max-w-5xl mx-auto px-6 py-25 text-center">
-            <span
-                class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-6 py-4 rounded-full uppercase tracking-widest mb-6">
+            <span class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-6 py-4 rounded-full uppercase tracking-widest mb-6">
                 Annual Event. 2026
             </span>
             <h1 class="font-display text-5xl md:text-7xl font-extrabold text-slate-900 leading-tight mb-6">
                 Webcraft <br />
                 <span class="text-indigo-600">Summit</span>
             </h1>
-            <p class="text-lg md:text-xl text-slate-500 mx-w-xl x-auto mb-10">
-                A one day gathering for designer,developers and visionaries to explore
-                the possibilities of modern web development
+            <p class="font-serif text-lg md:text-xl text-slate-500 mx-w-xl mx-auto mb-10">
+                A one day gathering for designers, developers and visionaries to 
+                explore the possibilities of modern web development
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#"
-                    class="bg-indigo-600 text-white px-8 py-3.5 rounded-full text-semibold text-base hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200">
-                    Get Your ticket
-                </a>
-                <a href="#"
-                    class="border-2 border-slate-200 text-slate-700 px-8 py-3.5 rounded-full font-semibold hover:border-slate-400 hover:bg-slate-50 transition-colors">Learn
-                    More</a>
+                <a 
+                href="#" 
+                class="bg-indigo-600 text-white px-8 py-3.5 rounded-full text-semibold text-base hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200">
+                Get your ticket
+            </a>
+                <a 
+                href="#" 
+                class="border-2 border-slate-200 text-slate-700 px-8 py-3.5 rounded-full font-semibold hover: border-slate-400 hover: bg-slate-50 transition-colors">Learn More</a>
             </div>
         </div>
     </section>
-    <!-- End of hero section -->
+    <!-- end of hero-section -->
 
     <section class="py-20 bg-white">
         <div class="max-w-5xl mx-auto px-6">
             <div class="text-center mb-12">
-                <p class="text-sm font-extrabold text-indigo-500 uppercase tracking-widest mb-2">
+                <p class="text-sm font-semibold text-indigo-500 uppercase tracking-widest mb-2">
                     Event Details
                 </p>
-                <h2 class="font-display text-3xl font-sans text-slate-900">
+                <h2 class="font-display text-3xl font-bold text-slate-900">
                     Everything you need to know about the event
                 </h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div
-                    class="bg-slate-50 border-slate-100 rounded-2xl p-8 text-center hover:translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <div class="mb-4">
-                        <i class="fa-solid fa-calendar"></i>
+                <div class="bg-slate-50 border border-slate-100 rounded-2xl p-8 text-center hover:translate-y-1 hover: shadow-lg transition-all duration-300">
+                    <div class="text-4xl mb-4">
+                        <i class="fa-regular fa-calendar-days"></i>
                     </div>
-                    <p class="text-xs font-semibold text-slate-400 tracking-wide mb-2">
+                    <p class="text-xs font-semibold text-slate-400 uppercase tracking-wide mb-2">
                         Date and Time
                     </p>
-                    <h3 class="font-display">June 15 2026</h3>
+                    <h3 class="font-display text-xl font-bold text-slate-900 mb-1">
+                        June 15 2026
+                    </h3>
                     <p class="text-sm text-slate-500">9:00AM - 6:00PM</p>
                 </div>
+
                 <!-- end of card 1 -->
 
-                <div
-                    class="bg-slate-600 rounded-2xl p-8 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <div class="mb-4 text-white">
-                        <i class="fa-solid fa-location-crosshairs"></i>
+                <div class="bg-slate-600 rounded-2xl p-8 text-center hover:translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <div class="text-xl mb-4 text-white">
+                        <i class="fa-solid fa-location-dot"></i>
                     </div>
                     <p class="text-xs font-semibold text-indigo-200 tracking-wide uppercase mb-2">
                         Venue
@@ -89,24 +98,49 @@
                 </div>
                 <!-- end of card 2 -->
 
-                <div 
-                    class="bg-emerald-500 rounded-2xl p-8 text-center hover:-translate-y-1 hover:shadow-lg transition-all duration-300">
-                    <div class="mb-4 text-amber-50 text-4xl">
+                <div class="bg-emerald-500 border border-slate-100 rounded-2xl p-8 text-center hover:translate-y-1 hover:shadow-lg transition-all duration-300">
+                    <div class="text-xl mb-4">
                         <i class="fa-solid fa-microphone"></i>
                     </div>
-                    <p class="texr-xs font-semibold text-indigo-200 tracking-wide uppercase mb-2"
-                    >
+                    <p class="text-xs font-semibold text-white-400 uppercase tracking-wide mb-2">
                         Speaker
                     </p>
-                    <h3 class="text-display text-xl font-bold text-white">Aditya Dada</h3>
-                    <p class="text sm text-indigo-200">Full-Stack Developer</p>
+                    <h3 class="font-display text-xl font-bold text-slate-900 mb-1">
+                        Aditya dada
+                    </h3>
+                    <p class="text-sm text-slate-500">
+                        Industry leaders sharing insights on modern web technologies
+                    </p>
                 </div>
-                <!-- end of card 3 -->
-                
-
             </div>
         </div>
     </section>
-</body>
+    <!-- end of card section -->
 
+    <footer class="bg-slate-900 text-white">
+        <div class="max-w-5xl mx-auto px-6 py-12 flex flex-col sm:flex-row gap-4 items-center justify-between">
+            <div class="text-center sm:text-left">
+                <p class="font-display text-lg font-bold text-indigo-400 mb-1">
+                    Webcraft Summmit
+                </p>
+                <p class="text-sm text-slate-400">
+                    @2026 webcraft All rights reserved
+                </p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">
+                    Contact
+                </a>
+
+                 <a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">
+                    Privacy
+                </a>
+                 <a href="#" class="text-sm text-slate-400 hover:text-white transition-colors">
+                    Instagram
+                </a>
+            </div>
+        </div>
+    </footer>
+    <!-- end of footer -->
+</body>
 </html>
